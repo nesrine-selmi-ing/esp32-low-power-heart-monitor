@@ -3,7 +3,7 @@
 A portable heart-rate and SpO2 monitor built around an ESP32 D1 Mini and a MAX30102 optical sensor. It shows the readings on an OLED screen and sounds a buzzer when they leave the normal range.
 
 Second-year project (PFA), Mechatronics Engineering, ENICarthage, 2025-2026.
-**Authors:** Nesrine Selmi and Khadija Azzaz. **Supervisor:** Mr. Ferid Harabi.
+**Design and development:** Nesrine Selmi. **Project report:** Nesrine Selmi and Khadija Azzaz. **Supervisor:** Mr. Ferid Harabi.
 
 > Educational prototype. Not a medical device.
 
