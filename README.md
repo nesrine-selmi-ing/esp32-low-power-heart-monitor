@@ -7,6 +7,13 @@ Second-year project (PFA), Mechatronics Engineering, ENICarthage, 2025-2026.
 
 > Educational prototype. Not a medical device.
 
+<p>
+  <img src="images/13d43d1c-afd6-4f17-91ec-928f574aa7af.jpg" height="320" alt="Prototype worn on the wrist, showing BPM and SpO2">
+  <img src="images/6688d724-2e83-4bf6-8ac0-873e852e1c76%201.jpg" height="320" alt="Prototype with its strap, on the workbench">
+</p>
+
+*The prototype, running the original firmware.*
+
 ## Status
 
 This firmware was rewritten from the project report, with AI assistance. It compiles for the ESP32 (Arduino core 2.0.17) and its signal processing passes the PC tests in `test/`. **It has not been run on the prototype yet.** The prototype results below were obtained with the original firmware.
