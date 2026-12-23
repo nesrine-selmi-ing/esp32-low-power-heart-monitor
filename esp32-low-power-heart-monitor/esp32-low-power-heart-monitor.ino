@@ -2,7 +2,7 @@
   Portable low-power heart-rate monitor
   ESP32 D1 Mini + MAX30102 + 1.3" OLED (SH1106) + active buzzer
 
-  Nesrine Selmi & Khadija Azzaz - ENICarthage, 2025-2026
+  Nesrine Selmi - ENICarthage, 2025-2026
   Educational prototype. Not a medical device.
 */
 #include <Wire.h>
